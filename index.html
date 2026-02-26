@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kriz Koordinasyon Platformu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="İlan ara...">
+    </div>
+
+    <!-- Offline Uyarı Bandı -->
+    <div id="offlineBanner" class="offline hidden">
+        ⚠️ Çevrimdışı moddasınız. Son kaydedilen veriler gösteriliyor.
+    </div>
+
+    <header>
+        <h1>Afet Yardım Koordinasyon Platformu</h1>
+        <p class="subtitle">
+            Gerçek zamanlı yardım koordinasyonu ve gönüllü eşleştirme platformu
+        </p>
+    </header>
+    <!-- Kategori Butonları -->
+    <section class="categories" id="categoryButtons"></section>
+
+    <!-- Ana İçerik -->
+    <main>
+        <div class="list-section">
+            <h2>Yardım İlanları</h2>
+            <div id="helpList"></div>
+        </div>
+
+        <div class="task-section">
+            <h2>Üstlendiğim Görevler (<span id="taskCount">0</span>)</h2>
+            <div id="myTasks"></div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

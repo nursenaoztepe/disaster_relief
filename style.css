@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #eef2f7, #f8fafc);
+}
+
+header {
+  background: #1e3a5f;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.categories {
+  text-align: center;
+  padding: 20px;
+}
+
+.categories button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  background: #2c5282;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.list-section, .task-section {
+  flex: 1;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-left: 5px solid #e53e3e;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  border: none;
+  background: #e53e3e;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.offline {
+  background: #c53030;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media(max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+}
+.search-box {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.subtitle {
+  opacity: 0.85;
+  margin-top: 8px;
+}
